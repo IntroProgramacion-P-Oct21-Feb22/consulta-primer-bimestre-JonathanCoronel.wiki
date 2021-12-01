@@ -82,11 +82,14 @@ Estos son algunos ejemplos de empresas que utilizan Python.
 
 ## Ejemplos con lenguaje Python <br/>
 Algunos ejemplos de python se presentan a acontinuación:<br/>
+
 Ejemplo 01 <br/>
 <img src="https://github.com/IntroProgramacion-P-Oct21-Feb22/consulta-primer-bimestre-JonathanCoronel/blob/main/Ejemplo01.png?raw=true" width="700">
 
 Ejemplo 02 <br/>
-<img src="https://github.com/IntroProgramacion-P-Oct21-Feb22/consulta-primer-bimestre-JonathanCoronel/blob/main/Ejemplo01.png?raw=true" width="700">
+<img src="https://github.com/IntroProgramacion-P-Oct21-Feb22/consulta-primer-bimestre-JonathanCoronel/blob/main/Ejemplo02.png?raw=true" width="700">
+
+EL codigo de dichos ejemplos estan subidos en su respectivo repositorio
 ## Referencias<br/>
 Capacitarte. (s. f.). 1.3. Ventajas y desventajas — Materiales del entrenamiento de programación en Python - Nivel básico. https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion1/ventajas_desventajas.html<br/>
 Covantec. (s. f.). ¿Qué es y para qué sirve Python? https://www.capacitarte.org/blog/nota/que-es-y-para-que-sirve-python<br/>

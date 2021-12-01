@@ -17,7 +17,7 @@ Las ventajas del lenguaje Python son las siguientes:<br/>
 ### Desventajas
 Las desventajas del lenguaje Python son las siguientes:
 
-![](https://th.bing.com/th/id/R.96fcc5313371876a5e27fedee2999e7d?rik=qnkBY5Deh4Vb7g&riu=http%3a%2f%2fwww.cursopro.com%2fwp-content%2fuploads%2f2015%2f02%2fdesastre-informatico1.jpg&ehk=DefOusXBJzBrdBeUViDmFZCvvplRztPqKsQSP55Tixs%3d&risl=&pid=ImgRaw&r=0&sres=1&sresct=1)<br/>
+<img src="https://th.bing.com/th/id/R.96fcc5313371876a5e27fedee2999e7d?rik=qnkBY5Deh4Vb7g&riu=http%3a%2f%2fwww.cursopro.com%2fwp-content%2fuploads%2f2015%2f02%2fdesastre-informatico1.jpg&ehk=DefOusXBJzBrdBeUViDmFZCvvplRztPqKsQSP55Tixs%3d&risl=&pid=ImgRaw&r=0&sres=1&sresct=1" width="800"><br/>
 **Curva de aprendizaje**--> La «curva de aprendizaje cuando ya estás en la parte web no es tan sencilla».<br/>
 **Hosting**--> La mayoría de los servidores no tienen soporte a Python, y si lo soportan, la configuración es un poco difícil.<br/>
 **Librerías incluidas**--> Algunas librerías que trae por defecto no son del gusto de amplio de la comunidad, y optan a usar librerías de terceros.<br/>
@@ -45,8 +45,44 @@ A Spotify le encanta lo rápido que es el proceso de desarrollo cuando escribe y
 
 **Netflix**<br/>
 Netflix utiliza Python para automatizar tareas, para explorar datos y limpieza, junto a otros usos de visualización. Otra gran área donde Python resulta imprescindible en el entrenamiento para aprendizaje automático, en algoritmos de recomendación, algoritmos para la elección del arte que muestra o algoritmos de marketing. En líneas generales, ser intuitivo para resolver problemas de red, la clave del uso de Python en Netflix.<br/>
-<img src="https://th.bing.com/th/id/R.38d60f76aab05bbaa40bc192829d305f?rik=JIQWLDIDy%2b1HAQ&riu=http%3a%2f%2fwww.pcactual.com%2fmedio%2f2016%2f11%2f13%2fnetflix_888b88d6.jpg&ehk=f9xpDdlwREgjcGNVit7F%2bfq5gfjJMCdxuB%2b21hm0sB4%3d&risl=&pid=ImgRaw&r=0&sres=1&sresct=1" width="300"><br/>
+<img src="https://th.bing.com/th/id/R.38d60f76aab05bbaa40bc192829d305f?rik=JIQWLDIDy%2b1HAQ&riu=http%3a%2f%2fwww.pcactual.com%2fmedio%2f2016%2f11%2f13%2fnetflix_888b88d6.jpg&ehk=f9xpDdlwREgjcGNVit7F%2bfq5gfjJMCdxuB%2b21hm0sB4%3d&risl=&pid=ImgRaw&r=0&sres=1&sresct=1" width="300">
 
 **La NASA**<br/>
 Puedes estar sorprendido, porque la Administración Nacional de Aeronáutica y del Espacio utiliza Python en gran cantidad de aplicaciones que ejecuta en el desarrollo de sus proyectos.<br/>
 <img src="https://th.bing.com/th/id/R.a93cd7b6dc3add889e9f27eae6140b69?rik=CAJ05tFDmUVgkQ&riu=http%3a%2f%2fwww.letribunaldunet.fr%2fwp-content%2fuploads%2f2019%2f04%2fgscmgae-625x352.png&ehk=Uzt%2f5uHr9p6niW%2f%2ffFniuf9Ce0cYJlO5%2fQnWuh%2f8bdQ%3d&risl=&pid=ImgRaw&r=0" width="300">
+
+Estos son algunos ejemplos de empresas que utilizan Python.
+## Procesos de instalación
+1. Ponemos en nuestro navegador descargar phyton, entramos a la primera pagina y nos aparecera la opcion de descarga, usualmente detecto nuestro sistema y lo podemos descargar directamente.<br/>
+<img src="https://www.tutlane.com/images/python/python_download_latest_version.PNG" width="700">
+
+2. Una vez sea descargado, damos clic sobre él y será abierto el asistente de instalación de Python en Windows.<br/>
+<img src="https://www.solvetic.com/uploads/monthly_10_2020/tutorials-9832-0-81060300-1603714647.jpg" width="700">
+
+3. Allí en primer lugar activaremos la casilla “Add Python 3.9 to PATH”.<br/>
+<img src="https://www.solvetic.com/uploads/monthly_10_2020/tutorials-9832-0-02608900-1603714648.jpg" width="700">
+
+4. Luego seleccionamos la opción “Customize installation” y veremos esto.<br/>
+<img src="https://www.solvetic.com/uploads/monthly_10_2020/tutorials-9832-0-24846300-1603714648.jpg" width="700">
+
+5. Allí podemos activar o no las características opcionales de Python, damos clic en Next y en la siguiente ventana veremos algunas opciones adicionales.<br/>
+<img src="https://www.solvetic.com/uploads/monthly_10_2020/tutorials-9832-0-44486300-1603714648.jpg" width="700">
+
+6. Activamos la casilla “Install for all users” y esto modificara la ruta donde se instala Python en el sistema.<br/>
+<img src="https://www.solvetic.com/uploads/monthly_10_2020/tutorials-9832-0-70367200-1603714648.jpg" width="700">
+
+7. Damos clic en “Install” para llevar a cabo el proceso de instalación de Python.<br/>
+<img src="https://www.solvetic.com/uploads/monthly_10_2020/tutorials-9832-0-92063200-1603714648.jpg" width="700">
+
+8. Una vez este proceso llegue a su fin veremos lo siguiente. Damos clic en “Close” para salir del asistente.<br/>
+<img src="https://www.solvetic.com/uploads/monthly_10_2020/tutorials-9832-0-22142100-1603714649.jpg" width="700">
+
+9. Por ultimo accedemos al símbolo del sistema como administradores y En la consola vamos a comprobar la versión de Python con el siguiente comando: python .<br/>
+<img src="https://www.solvetic.com/uploads/monthly_10_2020/tutorials-9832-0-17368000-1603714651.png" width="700">
+
+## Referencias<br/>
+Capacitarte. (s. f.). 1.3. Ventajas y desventajas — Materiales del entrenamiento de programación en Python - Nivel básico. https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion1/ventajas_desventajas.html<br/>
+Covantec. (s. f.). ¿Qué es y para qué sirve Python? https://www.capacitarte.org/blog/nota/que-es-y-para-que-sirve-python<br/>
+School, T. (2021, 3 septiembre). ¿Quiénes usan Python? Descubre las empresas que utilizan este lenguaje. Tokio School. https://www.tokioschool.com/noticias/quienes-usan-python-empresas/<br/>
+Sistemas, S. (2020, 26 octubre). Instalar Python 3.9 en Windows 10. Solvetic. https://www.solvetic.com/tutoriales/article/9130-instalar-python-3-9-en-windows-10/<br/>
+Universidad de Medellín. (s. f.). Programación en Python. https://www.udem.edu.co/index.php/cursos-en-lenguajes-de-programacion/programacion-en-python#:%7E:text=Algunas%20empresas%20que%20usan%20Python%3A%20Amazon%2C%20Google%2C,Yahoo%21%2C%20Disney%2C%20Nokia%2C%20e%20IBM%20usan%20Python

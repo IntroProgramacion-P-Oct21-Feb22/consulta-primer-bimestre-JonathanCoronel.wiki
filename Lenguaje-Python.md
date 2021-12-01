@@ -80,6 +80,8 @@ Estos son algunos ejemplos de empresas que utilizan Python.
 9. Por ultimo accedemos al símbolo del sistema como administradores y En la consola vamos a comprobar la versión de Python con el siguiente comando: python .<br/>
 <img src="https://www.solvetic.com/uploads/monthly_10_2020/tutorials-9832-0-17368000-1603714651.png" width="700">
 
+## Ejemplos con lenguaje Python <br/>
+Algunos ejemplos de python se presentan a acontinuación:
 ## Referencias<br/>
 Capacitarte. (s. f.). 1.3. Ventajas y desventajas — Materiales del entrenamiento de programación en Python - Nivel básico. https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion1/ventajas_desventajas.html<br/>
 Covantec. (s. f.). ¿Qué es y para qué sirve Python? https://www.capacitarte.org/blog/nota/que-es-y-para-que-sirve-python<br/>
